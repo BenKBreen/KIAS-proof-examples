@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# A group presentation that collapses to the trivial group
+# Yu Tsumura's 554th problem
 
 Let `x, y` be generators of a group `G` with relations
 
@@ -9,9 +9,6 @@ Let `x, y` be generators of a group `G` with relations
   `y * x^2 = x^3 * y`.
 
 Prove that `G` is the trivial group.
-
-The generation hypothesis is expressed as `Subgroup.closure {x, y} = ⊤`, and
-"`G` is the trivial group" is expressed by saying that its order is one.
 -/
 
 theorem the_554th_problem {G : Type*} [Group G] (x y : G)

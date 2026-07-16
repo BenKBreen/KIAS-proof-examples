@@ -10,13 +10,14 @@ KIAS-proof-examples/
 ├── lean-toolchain           # leanprover/lean4:v4.30.0
 ├── Examples.lean            # aggregates all example modules
 └── Examples/                # the examples folder
-    └── TrivialGroupProblem.lean
+    ├── example_1.lean
+    ├── example_2.lean
+    └── example_3.lean
 ```
 
 ## Building
 
-The project declares Mathlib as a dependency but is not yet built. To fetch the
-prebuilt Mathlib cache and compile:
+To fetch the prebuilt Mathlib cache and compile:
 
 ```bash
 cd KIAS-proof-examples
@@ -26,7 +27,23 @@ lake build
 
 ## Examples
 
-- `Examples/TrivialGroupProblem.lean` — a group presentation with relations
-  `x * y^2 = y^3 * x` and `y * x^2 = x^3 * y` that collapses to the trivial
-  group. The theorem is left as `sorry` so it can be proved (e.g. with
-  `ax-prover prove Examples/TrivialGroupProblem.lean:the_554th_problem`).
+- `Examples/example_1.lean` — a sliding-block conservation-of-energy problem.
+- `Examples/example_2.lean` — Dummit and Foote, Section 1.1, Problem 25:
+  a group in which every element squares to one is abelian.
+- `Examples/example_3.lean` — Yu Tsumura's 554th group-theory problem.
+
+Each theorem is left as `sorry` so it can be used as a proof exercise.
+
+## More challenging benchmarks
+
+- [PutnamBench](https://github.com/TrishulLab/PutnamBench) — formalized Putnam
+  Mathematical Competition problems.
+- The FATE (Formal Algebra Theorem Evaluation) series:
+  [FATE-M](https://github.com/frenzymath/FATE-M),
+  [FATE-H](https://github.com/frenzymath/FATE-H), and
+  [FATE-X](https://github.com/frenzymath/FATE-X), ranging from textbook
+  exercises to problems at and beyond PhD qualifying-exam level.
+
+> **Data-contamination note:** Do not publicly post solutions to these
+> benchmark problems. Keeping solutions private helps preserve benchmark
+> integrity and prevents test-data contamination.
